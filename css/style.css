@@ -464,8 +464,6 @@ a.back-to-top {
     border: 1px solid #d5dde8;
     text-align: center;
 }
-/* ---------- Lab 23: Flexbox ---------- */
-
 header {
     display: flex;
     flex-direction: row;
@@ -528,4 +526,13 @@ footer p {
     padding: 0.4rem 0.8rem;
     background-color: white;
     border: 1px solid #d5dde8;
+}
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+.project-grid .card {
+    margin: 0;
 }
