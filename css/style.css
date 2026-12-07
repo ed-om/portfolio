@@ -346,13 +346,13 @@ header .tagline {
     color: rgba(2, 40, 52, 0.85);
 }
 
-header nav a:link,
-header nav a:visited {
+nav a:link,
+nav a:visited {
     color: rgb(8, 85, 124);
     border-color: rgba(0, 120, 240, 0.6);
 }
 
-header nav a:hover {
+nav a:hover {
     background-color: rgba(255, 255, 255, 0.15);
 }
 
@@ -410,4 +410,13 @@ pre {
     color: #e4e9f0;
     padding: 1rem;
     overflow: auto;
+}
+/* ---------- Lab 22: Position, z-index, centring ---------- */
+
+body > nav {
+    position: sticky;
+    top: 0;
+    background-color: #0b2d55;
+    text-align: center;
+    padding: 0.5rem;
 }
