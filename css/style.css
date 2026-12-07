@@ -667,3 +667,11 @@ textarea {
     }
 
 }
+@media (pointer: coarse) {
+
+    .btn,
+    nav a {
+        min-height: 44px;
+    }
+
+}
