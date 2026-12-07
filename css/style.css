@@ -22,6 +22,7 @@
     --glow: #fff3dc;
 
     --space: 1rem;
+    --radius: 0.5rem;
 }
 * {
     box-sizing: border-box;
@@ -120,6 +121,7 @@ h1, h2, h3 {
     font-size: 1rem;
     border: none;
     cursor: pointer;
+    border-radius: var(--radius);
 }
 
 .btn-secondary {
@@ -129,6 +131,7 @@ h1, h2, h3 {
 .card {
     background-color: var(--surface);
     position: relative;
+    border-radius: var(--radius);
 }
 
 h1 {
@@ -486,6 +489,7 @@ a.back-to-top {
     background-color: var(--surface);
     border: 1px solid var(--border);
     text-align: center;
+    border-radius: var(--radius);
 }
 header {
     display: flex;
@@ -530,6 +534,7 @@ footer p {
     display: flex;
     flex-wrap: wrap;
     gap: 0.75rem;
+    border-radius: var(--radius);
 }
 
 .contact-links p {
@@ -542,6 +547,7 @@ footer p {
     display: flex;
     flex-wrap: wrap;
     gap: 0.75rem;
+    border-radius: var(--radius);
 }
 
 .contact-links p {
