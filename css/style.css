@@ -675,3 +675,12 @@ textarea {
     }
 
 }
+
+.btn,
+nav a {
+    transition: background-color 0.3s ease;
+}
+
+.card img {
+    transition: opacity 0.3s ease;
+}
