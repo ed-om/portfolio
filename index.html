@@ -20,26 +20,30 @@
 
 <body>
 
-    <header>
-        <canvas id="logo" width="120" height="120" role="img" aria-label="EA personal logo">
-            EA
-        </canvas>
+    <<header id="top">
+
+    <canvas id="logo" width="120" height="120" role="img" aria-label="EA personal logo">
+        EA
+    </canvas>
+
+    <img
+        src="images/profile.jpg"
+        alt="Portrait of Edom Anteneh"
+        title="Edom Anteneh"
+        width="200"
+        height="200"
+    >
+
+    <div class="hero-text">
 
         <h1>Edom Anteneh</h1>
-
-        <img src="images/profile.jpg"
-             alt="Portrait of Edom Anteneh"
-             title="Edom Anteneh"
-             width="200"
-             height="200">
 
         <p class="tagline">
             Software Engineering student and aspiring developer.
         </p>
 
-        <button type="button" class="btn"
-                onclick="document.getElementById('hireDialog').showModal()">
-            Hire me
+        <button type="button" class="btn" onclick="document.getElementById('hireDialog').showModal()">
+            Hire Me
         </button>
 
         <dialog id="hireDialog">
@@ -51,21 +55,21 @@
             </p>
 
             <p>
-                <a href="#contact"
-                   onclick="document.getElementById('hireDialog').close()">
+                <a href="#contact" onclick="document.getElementById('hireDialog').close()">
                     Send me a message
                 </a>
                 or
                 <a href="files/cv.pdf" download>download my CV</a>.
             </p>
 
-            <button type="button"
-                    onclick="document.getElementById('hireDialog').close()">
+            <button type="button" onclick="document.getElementById('hireDialog').close()">
                 Close
             </button>
         </dialog>
 
-    </header>
+    </div>
+
+</header>
 
     <nav aria-label="Main navigation">
             <a href="#about">About</a> 
