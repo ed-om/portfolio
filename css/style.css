@@ -107,6 +107,7 @@ h1, h2, h3 {
 
 .card {
     background-color: white;
+    position: relative;
 }
 
 h1 {
@@ -428,4 +429,14 @@ a.back-to-top {
     color: #22313f;
     padding: 0.5rem 1rem;
     font-weight: 600;
+}
+.badge {
+    position: absolute;
+    top: 0.75rem;
+    right: 0.75rem;
+    background-color: hsl(37, 91%, 55%);
+    color: #22313f;
+    font-size: 0.75rem;
+    padding: 0.2rem 0.6rem;
+    border-radius: 1rem;
 }
